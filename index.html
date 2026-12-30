@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#153d2a">
+    <meta name="description" content="Practical crop growing, seed, soil, and plant health guides for farmers in Rwanda.">
+    <title>Ubuhinzi Bwacu — Grow with confidence</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ubuhinzi Bwacu home">
+        <span class="brand-mark" aria-hidden="true">🌱</span>
+        <span>ubuhinzi<span class="brand-light"> bwacu</span></span>
+      </a>
+      <nav class="top-links" aria-label="Main navigation">
+        <a href="#guides" data-copy="navGuides">Farm guides</a>
+        <a href="#about" data-copy="navAbout">About</a>
+      </nav>
+      <button class="language-switch" id="language-switch" type="button" aria-label="Switch language">KIN</button>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="eyebrow">MADE FOR RWANDAN FARMERS</span></div>
+          <h1 data-copy="heroTitle">Grow better.<br><em>Harvest more.</em></h1>
+          <p class="hero-description" data-copy="heroText">Straightforward, locally minded farming knowledge for every season — from choosing seed to protecting your harvest.</p>
+          <a class="hero-action" href="#guides"><span data-copy="heroCta">Explore farm guides</span><span aria-hidden="true">↘</span></a>
+          <div class="hero-note"><span class="note-icon">✳</span><span data-copy="heroNote">Small steps. Stronger harvests.</span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Illustration of a green hillside farm">
+          <div class="sun"></div>
+          <div class="hill hill-back"></div>
+          <div class="hill hill-front"></div>
+          <div class="field-lines"></div>
+          <div class="farm-label"><span class="label-icon">🌾</span><span><b data-copy="heroLabel">Knowledge for your field</b><small data-copy="heroSub">Rooted in Rwanda</small></span></div>
+          <div class="floating-leaf">✦</div>
+        </div>
+      </section>
+
+      <section class="guide-section" id="guides">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow section-eyebrow"><span class="eyebrow-dot"></span><span data-copy="libraryEyebrow">YOUR FARMING LIBRARY</span></div>
+            <h2 data-copy="libraryTitle">Find the advice<br class="mobile-break"> you need.</h2>
+          </div>
+          <p data-copy="libraryText">Useful, practical guidance to help you make confident decisions in the field.</p>
+        </div>
+
+        <div class="search-row">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" autocomplete="off" data-copy-placeholder="searchPlaceholder" placeholder="Search crops, pests, or advice...">
+            <kbd>/</kbd>
+          </label>
+          <div class="result-count" id="result-count" aria-live="polite"></div>
+        </div>
+        <div class="filter-row" id="filter-row" role="group" aria-label="Filter farm guides"></div>
+        <div class="cards-grid" id="guide-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">🌿</span>
+          <h3 data-copy="emptyTitle">No guides found</h3>
+          <p data-copy="emptyText">Try another search or choose a different topic.</p>
+          <button type="button" id="clear-search" class="text-button" data-copy="clearSearch">Clear search</button>
+        </div>
+      </section>
+
+      <section class="field-note">
+        <div class="field-note-icon" aria-hidden="true">i</div>
+        <div>
+          <h2 data-copy="noteTitle">Good farming starts with local knowledge.</h2>
+          <p data-copy="noteText">Conditions differ by district, altitude, soil, and season. Use these guides as a starting point, and confirm seed choice, fertilizer rates, and pesticide use with your local agronomist or Rwanda Agriculture and Animal Resources Development Board (RAB) extension officer.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">🌱</span><span>ubuhinzi<span class="brand-light"> bwacu</span></span></a>
+      <p data-copy="footerText">Growing knowledge, together. Made for Rwanda.</p>
+      <span class="footer-year">© <span id="year"></span></span>
+    </footer>
+  </body>
+</html>
